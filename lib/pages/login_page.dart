@@ -115,6 +115,7 @@ class _LoginPageState extends State<LoginPage> {
               onPressed: () {
 
                 // navigates to main page
+                Navigator.pushNamed(context, '/student_dashboard');
               },
                horizontalPadding: 120,
                 verticalPadding: 15,

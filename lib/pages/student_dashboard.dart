@@ -70,6 +70,7 @@ class _StudentDashboardState extends State<StudentDashboard> {
                         ],
                       ), ),
                     const SizedBox(width: 12,),
+
                     ClipRRect(
                       borderRadius: BorderRadius.circular(12),
                       child: Image.asset('assets/images/af94dc9f1348574d0539f1169a825953.jpg',
@@ -242,7 +243,147 @@ class _StudentDashboardState extends State<StudentDashboard> {
 
               ),
 
+              // third 
 
+                const SizedBox(height: 20,),
+
+              
+               Container(
+                padding: EdgeInsets.all(10),
+                decoration: BoxDecoration(
+                  border: Border.all(color: Colors.grey),
+                  borderRadius: BorderRadius.circular(16),
+                ),
+
+              child:Row(
+
+                children: [
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(12),
+                    child: Image.asset('assets/images/af94dc9f1348574d0539f1169a825953.jpg',
+                    width: 150,
+                    height: 130,
+                    fit: BoxFit.cover,),
+                  ),
+
+                  const SizedBox(width: 20,),
+
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text('Unidaz Hostel',
+                        style: TextStyle(
+                          fontSize: 20,
+                          fontWeight: FontWeight.bold
+                        ),),
+                    
+                        const SizedBox(height: 6,),
+                    
+                        Text('Abeka, tesano',
+                        style: TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.normal
+                        ),),
+                    
+                        const SizedBox(height: 6,),
+                    
+                        Row(
+                          children: [
+                            Icon(Icons.star, color: Colors.yellow,),
+                            const SizedBox(width: 4,),
+                            Text('4.5',
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.normal
+                            ),),
+                          ],
+                        ),
+
+                         const SizedBox(height: 6,),
+                    
+                        Text('GHc 3000/semester',
+                        style: TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.normal
+                        ),),
+                      ],
+                    ),
+                  )
+                ],
+              ),
+
+              ),
+
+              const SizedBox(height: 20,),
+
+              
+               Container(
+                padding: EdgeInsets.all(10),
+                decoration: BoxDecoration(
+                  border: Border.all(color: Colors.grey),
+                  borderRadius: BorderRadius.circular(16),
+                ),
+
+              child:Row(
+
+                children: [
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(12),
+                    child: Image.asset('assets/images/af94dc9f1348574d0539f1169a825953.jpg',
+                    width: 150,
+                    height: 130,
+                    fit: BoxFit.cover,),
+                  ),
+
+                  const SizedBox(width: 20,),
+
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text('Unidaz Hostel',
+                        style: TextStyle(
+                          fontSize: 20,
+                          fontWeight: FontWeight.bold
+                        ),),
+                    
+                        const SizedBox(height: 6,),
+                    
+                        Text('Abeka, tesano',
+                        style: TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.normal
+                        ),),
+                    
+                        const SizedBox(height: 6,),
+                    
+                        Row(
+                          children: [
+                            Icon(Icons.star, color: Colors.yellow,),
+                            const SizedBox(width: 4,),
+                            Text('4.5',
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.normal
+                            ),),
+                          ],
+                        ),
+
+                         const SizedBox(height: 6,),
+                    
+                        Text('GHc 3000/semester',
+                        style: TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.normal
+                        ),),
+                      ],
+                    ),
+                  )
+                ],
+              ),
+
+              ),
 
            
 
