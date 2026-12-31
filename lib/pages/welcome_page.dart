@@ -11,12 +11,19 @@ class WelcomePage extends StatelessWidget {
       width: double.infinity,
       height: double.infinity,
       decoration:BoxDecoration(
-        image: DecorationImage(image: AssetImage('assets/images/af94dc9f1348574d0539f1169a825953.jpg'),
-        fit: BoxFit.cover,
-        opacity: 0.8,
-      ), 
-    ),
-
+        // gradient shows if the photo asset is missing, so the
+        // screen never breaks while assets are being set up
+        // gradient: const LinearGradient(
+        //   begin: Alignment.topCenter,
+        //   end: Alignment.bottomCenter,
+        //   colors: [Color(0xFF1E3A5F), Color(0xFF0F172A)],
+        // ),
+        
+        image: DecorationImage(image:AssetImage('assets/images/af94dc9f1348574d0539f1169a825953.jpg'),
+        fit:BoxFit.cover,),
+        
+         
+      ),
     child: Container(
     
       color: Colors.black.withValues(alpha: 0.5),
@@ -32,10 +39,7 @@ class WelcomePage extends StatelessWidget {
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                  Image.asset('assets/logo/ca4771df2e21bd50fdd5d6759d21c7b3.png',
-                  height: 80,
-                  width: 80,
-                  ),
+                  const Icon(Icons.home_work, size: 64, color: Color(0xFFF59E0B)),
 
                   SizedBox(width: 25,),
 

@@ -17,6 +17,7 @@ class _LoginPageState extends State<LoginPage> {
  
   final TextEditingController _emailController = TextEditingController();
   final TextEditingController _passwordController = TextEditingController();
+  bool _isManager = false; // until Firebase Auth tells us the real role
  
   @override
   void dispose() {
@@ -111,11 +112,37 @@ class _LoginPageState extends State<LoginPage> {
 
                const SizedBox(height: 20,),
 
+              // Temporary role picker until Firebase Auth provides the role
+              Row(
+                children: [
+                  Expanded(
+                    child: ChoiceChip(
+                      label: const Text('Student'),
+                      selected: !_isManager,
+                      selectedColor: Primary,
+                      onSelected: (_) => setState(() => _isManager = false),
+                    ),
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: ChoiceChip(
+                      label: const Text('Manager'),
+                      selected: _isManager,
+                      selectedColor: Primary,
+                      onSelected: (_) => setState(() => _isManager = true),
+                    ),
+                  ),
+                ],
+              ),
+
+              const SizedBox(height: 20,),
+
               AppButton(text: 'login',
               onPressed: () {
-
-                // navigates to main page
-                Navigator.pushNamed(context, '/student_dashboard');
+                Navigator.pushReplacementNamed(
+                  context,
+                  _isManager ? '/manager_dashboard' : '/student_dashboard',
+                );
               },
                horizontalPadding: 120,
                 verticalPadding: 15,
@@ -166,10 +193,8 @@ class _LoginPageState extends State<LoginPage> {
                       onPressed: (){
                         // 
                       }, 
-                      icon: Image.asset('assets/logo/icons8-google-logo-48.png',
-                      height: 25,
+                      icon: Image.asset('assets/logo/icons8-google-logo-48.png',width: 27,height: 27,),//const Icon(Icons.g_mobiledata, size: 28),
                       // alignment: AlignmentGeometry.centerLeft,
-                      ),
                       
                       style: OutlinedButton.styleFrom(
                         side: BorderSide(color: Colors.black)
@@ -193,10 +218,9 @@ class _LoginPageState extends State<LoginPage> {
                       onPressed: (){
                         // allows user to sign in with apple account
                       }, 
-                      icon: Image.asset('assets/logo/pngwing.com.png',
-                      height: 25,
+                       icon: Image.asset('assets/logo/pngwing.com.png',width: 35,height: 35,),//const Icon(Icons.apple, size: 25),
                       // alignment: AlignmentGeometry.centerLeft,
-                      ),
+                      
                       
                       style: OutlinedButton.styleFrom(
                         side: BorderSide(color: Colors.black)

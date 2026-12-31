@@ -138,7 +138,7 @@ class _CreateManagerPageState extends State<CreateManagerPage> {
               AppButton(
                 text: "Create Account",
                 onPressed: () {
-                  // Handle create manager logic here
+                  Navigator.pushReplacementNamed(context, '/manager_dashboard');
                 },
                 horizontalPadding: 120,
                 verticalPadding: 15,

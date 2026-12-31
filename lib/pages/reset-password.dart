@@ -78,7 +78,7 @@ final TextEditingController _emailController = TextEditingController();
                   const Text("Remember your password?"),
                   TextButton(
                     onPressed: () {
-                      Navigator.pushNamed(context, '/login_page');
+                      Navigator.of(context).maybePop();
                     },
                     child: Text("Login",
                       style: TextStyle(

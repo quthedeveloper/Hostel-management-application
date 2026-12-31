@@ -170,7 +170,7 @@ bool _obscureText = true;
                 text: "Create Account",
                 onPressed: () {
                   // Handle create manager logic here
-                  Navigator.pushNamed(context, '/student_dashboard');
+                  Navigator.pushReplacementNamed(context, '/student_dashboard');
                 },
                 horizontalPadding: 120,
                 verticalPadding: 15,

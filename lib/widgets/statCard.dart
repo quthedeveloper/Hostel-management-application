@@ -4,12 +4,6 @@ import '../helpers/colors.dart';
 
 
 
-class AppColors {
-  static const primary = Color(0xFFF59E0B); 
-  static const light = Color(0xFFF1F5F9);   
-}
-
-
 class StatCardData {
   final String id;
   final String label;
@@ -40,7 +34,7 @@ class StatCard extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.fromLTRB(16, 14, 14, 16),
       decoration: BoxDecoration(
-        color: AppColors.primary,
+        color: Primary,
         borderRadius: BorderRadius.circular(14),
       ),
       child: Column(
@@ -90,7 +84,7 @@ class StatCard extends StatelessWidget {
           Text(
             data.value,
             style: const TextStyle(
-              color: AppColors.light,
+              color: Light,
               fontSize: 26,
               fontWeight: FontWeight.w700,
               height: 1.1,
@@ -118,7 +112,7 @@ class StatCard extends StatelessWidget {
                   Text(
                     '${changePercent.abs().toStringAsFixed(0)}%',
                     style: const TextStyle(
-                      color: AppColors.light,
+                      color: Light,
                       fontSize: 12,
                       fontWeight: FontWeight.w600,
                     ),
